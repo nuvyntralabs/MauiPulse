@@ -8,7 +8,7 @@
 - Architecture / protocol: README.md
 - User guide: USER-GUIDE.md (host + CLI integration only)
 - Version: 1.0.1
-- TFMs: net10.0 (CLI tool + host library)
+- TFMs: net10.0, net11.0 (CLI tool + host library)
 - Install CLI: `dotnet tool install -g Plugin.Maui.Pulse.Cli --source https://api.nuget.org/v3/index.json`
 - Install host: `dotnet add package Plugin.Maui.Pulse` then `builder.UseMauiPulse()`. Still register the plugins you already use. No per-event POST.
 - Attach: `adb reverse tcp:7878 tcp:7878` then `maui-pulse attach --package <id> --android|--ios --port 7878`

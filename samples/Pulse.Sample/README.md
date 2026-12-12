@@ -15,7 +15,7 @@ Do not add this project to `Pulse.sln`. The demo types stand in for NetworkMonit
 
 ```bash
 adb reverse tcp:7878 tcp:7878
-ANDROID_SERIAL=<serial> dotnet build Pulse/samples/Pulse.Sample/Pulse.Sample.csproj -t:Run -f net10.0-android
+ANDROID_SERIAL=<serial> dotnet build Pulse/samples/Pulse.Sample/Pulse.Sample.csproj -t:Run -f net11.0-android
 ```
 
 Do not `adb install` the Debug APK (Fast Deploy needs `-t:Run`).

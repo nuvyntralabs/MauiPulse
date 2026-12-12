@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- Adds .NET 11. Multi-target libraries keep their existing frameworks and add net11. Single-target libraries are net11.
+
+
 ## 1.0.1
 
 - Pack `Plugin.Maui.Pulse` with `snupkg` so nuget.org publish matches other Plugin.Maui.* libraries. The CLI still omits symbols.
